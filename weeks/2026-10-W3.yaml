@@ -1,0 +1,124 @@
+topic: sliding-window
+topic-name: 슬라이딩 윈도우
+start: 2026-10-12
+end: 2026-10-18
+suggestions:
+  - id: leetcode-219
+    source: leetcode
+    title: 219. Contains Duplicate II
+    url: https://leetcode.com/problems/contains-duplicate-ii/
+    difficulty: 1
+    label: Easy
+  - id: programmers-12904
+    source: programmers
+    title: 가장 긴 팰린드롬
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/12904
+    difficulty: 2
+    label: Lv.3
+  - id: leetcode-3
+    source: leetcode
+    title: 3. Longest Substring Without Repeating Characters
+    url: https://leetcode.com/problems/longest-substring-without-repeating-characters/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-76
+    source: leetcode
+    title: 76. Minimum Window Substring
+    url: https://leetcode.com/problems/minimum-window-substring/
+    difficulty: 3
+    label: Hard
+  - id: leetcode-643
+    source: leetcode
+    title: 643. Maximum Average Subarray I
+    url: https://leetcode.com/problems/maximum-average-subarray-i/
+    difficulty: 1
+    label: Easy
+  - id: leetcode-658
+    source: leetcode
+    title: 658. Find K Closest Elements
+    url: https://leetcode.com/problems/find-k-closest-elements/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-30
+    source: leetcode
+    title: 30. Substring with Concatenation of All Words
+    url: https://leetcode.com/problems/substring-with-concatenation-of-all-words/
+    difficulty: 3
+    label: Hard
+  - id: leetcode-594
+    source: leetcode
+    title: 594. Longest Harmonious Subsequence
+    url: https://leetcode.com/problems/longest-harmonious-subsequence/
+    difficulty: 1
+    label: Easy
+  - id: leetcode-1004
+    source: leetcode
+    title: 1004. Max Consecutive Ones III
+    url: https://leetcode.com/problems/max-consecutive-ones-iii/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-480
+    source: leetcode
+    title: 480. Sliding Window Median
+    url: https://leetcode.com/problems/sliding-window-median/
+    difficulty: 3
+    label: Hard
+  - id: leetcode-209
+    source: leetcode
+    title: 209. Minimum Size Subarray Sum
+    url: https://leetcode.com/problems/minimum-size-subarray-sum/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-862
+    source: leetcode
+    title: 862. Shortest Subarray with Sum at Least K
+    url: https://leetcode.com/problems/shortest-subarray-with-sum-at-least-k/
+    difficulty: 3
+    label: Hard
+problems:
+  - id: leetcode-13
+    source: leetcode
+    title: 13. Roman to Integer
+    url: https://leetcode.com/problems/roman-to-integer/
+    difficulty: 1
+    label: Easy
+  - id: leetcode-28
+    source: leetcode
+    title: 28. Find the Index of the First Occurrence in a String
+    url: https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/
+    difficulty: 1
+    label: Easy
+  - id: leetcode-35
+    source: leetcode
+    title: 35. Search Insert Position
+    url: https://leetcode.com/problems/search-insert-position/
+    difficulty: 1
+    label: Easy
+  - id: leetcode-74
+    source: leetcode
+    title: 74. Search a 2D Matrix
+    url: https://leetcode.com/problems/search-a-2d-matrix/
+    difficulty: 2
+    label: Medium
+  - id: programmers-12952
+    source: programmers
+    title: N-Queen
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/12952
+    difficulty: 2
+    label: Lv.2
+assignments:
+  jihoon-devstu:
+    picked: []
+    random: leetcode-13
+  myh7754:
+    picked: []
+    random: programmers-12952
+  perish95:
+    picked: []
+    random: leetcode-35
+  pinodo:
+    picked: []
+    random: leetcode-74
+  sjungwon03:
+    picked: []
+    random: leetcode-28
