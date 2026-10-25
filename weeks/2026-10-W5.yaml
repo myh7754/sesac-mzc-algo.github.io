@@ -1,0 +1,124 @@
+topic: brute-force
+topic-name: 완전 탐색
+start: 2026-10-26
+end: 2026-11-01
+suggestions:
+  - id: programmers-42840
+    source: programmers
+    title: 모의고사
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/42840
+    difficulty: 1
+    label: Lv.1
+  - id: leetcode-1025
+    source: leetcode
+    title: 1025. Divisor Game
+    url: https://leetcode.com/problems/divisor-game/
+    difficulty: 1
+    label: Easy
+  - id: programmers-42842
+    source: programmers
+    title: 카펫
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/42842
+    difficulty: 2
+    label: Lv.2
+  - id: leetcode-816
+    source: leetcode
+    title: 816. Ambiguous Coordinates
+    url: https://leetcode.com/problems/ambiguous-coordinates/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-810
+    source: leetcode
+    title: 810. Chalkboard XOR Game
+    url: https://leetcode.com/problems/chalkboard-xor-game/
+    difficulty: 3
+    label: Hard
+  - id: leetcode-292
+    source: leetcode
+    title: 292. Nim Game
+    url: https://leetcode.com/problems/nim-game/
+    difficulty: 1
+    label: Easy
+  - id: programmers-86971
+    source: programmers
+    title: 전력망을 둘로 나누기
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/86971
+    difficulty: 2
+    label: Lv.2
+  - id: leetcode-970
+    source: leetcode
+    title: 970. Powerful Integers
+    url: https://leetcode.com/problems/powerful-integers/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-479
+    source: leetcode
+    title: 479. Largest Palindrome Product
+    url: https://leetcode.com/problems/largest-palindrome-product/
+    difficulty: 3
+    label: Hard
+  - id: programmers-87946
+    source: programmers
+    title: 피로도
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/87946
+    difficulty: 2
+    label: Lv.2
+  - id: leetcode-949
+    source: leetcode
+    title: 949. Largest Time for Given Digits
+    url: https://leetcode.com/problems/largest-time-for-given-digits/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-906
+    source: leetcode
+    title: 906. Super Palindromes
+    url: https://leetcode.com/problems/super-palindromes/
+    difficulty: 3
+    label: Hard
+problems:
+  - id: leetcode-133
+    source: leetcode
+    title: 133. Clone Graph
+    url: https://leetcode.com/problems/clone-graph/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-242
+    source: leetcode
+    title: 242. Valid Anagram
+    url: https://leetcode.com/problems/valid-anagram/
+    difficulty: 1
+    label: Easy
+  - id: leetcode-27
+    source: leetcode
+    title: 27. Remove Element
+    url: https://leetcode.com/problems/remove-element/
+    difficulty: 1
+    label: Easy
+  - id: leetcode-436
+    source: leetcode
+    title: 436. Find Right Interval
+    url: https://leetcode.com/problems/find-right-interval/
+    difficulty: 2
+    label: Medium
+  - id: programmers-42861
+    source: programmers
+    title: 섬 연결하기
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/42861
+    difficulty: 2
+    label: Lv.3
+assignments:
+  jihoon-devstu:
+    picked: []
+    random: leetcode-242
+  myh7754:
+    picked: []
+    random: leetcode-133
+  perish95:
+    picked: []
+    random: leetcode-436
+  pinodo:
+    picked: []
+    random: leetcode-27
+  sjungwon03:
+    picked: []
+    random: programmers-42861
