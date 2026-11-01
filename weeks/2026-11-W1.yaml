@@ -1,0 +1,124 @@
+topic: greedy
+topic-name: 그리디
+start: 2026-11-02
+end: 2026-11-08
+suggestions:
+  - id: programmers-42862
+    source: programmers
+    title: 체육복
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/42862
+    difficulty: 1
+    label: Lv.1
+  - id: leetcode-605
+    source: leetcode
+    title: 605. Can Place Flowers
+    url: https://leetcode.com/problems/can-place-flowers/
+    difficulty: 1
+    label: Easy
+  - id: programmers-42883
+    source: programmers
+    title: 큰 수 만들기
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/42883
+    difficulty: 2
+    label: Lv.2
+  - id: leetcode-122
+    source: leetcode
+    title: 122. Best Time to Buy and Sell Stock II
+    url: https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-502
+    source: leetcode
+    title: 502. IPO
+    url: https://leetcode.com/problems/ipo/
+    difficulty: 3
+    label: Hard
+  - id: leetcode-409
+    source: leetcode
+    title: 409. Longest Palindrome
+    url: https://leetcode.com/problems/longest-palindrome/
+    difficulty: 1
+    label: Easy
+  - id: programmers-42860
+    source: programmers
+    title: 조이스틱
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/42860
+    difficulty: 2
+    label: Lv.2
+  - id: leetcode-611
+    source: leetcode
+    title: 611. Valid Triangle Number
+    url: https://leetcode.com/problems/valid-triangle-number/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-135
+    source: leetcode
+    title: 135. Candy
+    url: https://leetcode.com/problems/candy/
+    difficulty: 3
+    label: Hard
+  - id: leetcode-860
+    source: leetcode
+    title: 860. Lemonade Change
+    url: https://leetcode.com/problems/lemonade-change/
+    difficulty: 1
+    label: Easy
+  - id: programmers-42885
+    source: programmers
+    title: 구명보트
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/42885
+    difficulty: 2
+    label: Lv.2
+  - id: leetcode-334
+    source: leetcode
+    title: 334. Increasing Triplet Subsequence
+    url: https://leetcode.com/problems/increasing-triplet-subsequence/
+    difficulty: 2
+    label: Medium
+problems:
+  - id: leetcode-30
+    source: leetcode
+    title: 30. Substring with Concatenation of All Words
+    url: https://leetcode.com/problems/substring-with-concatenation-of-all-words/
+    difficulty: 3
+    label: Hard
+  - id: leetcode-55
+    source: leetcode
+    title: 55. Jump Game
+    url: https://leetcode.com/problems/jump-game/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-872
+    source: leetcode
+    title: 872. Leaf-Similar Trees
+    url: https://leetcode.com/problems/leaf-similar-trees/
+    difficulty: 1
+    label: Easy
+  - id: programmers-42842
+    source: programmers
+    title: 카펫
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/42842
+    difficulty: 2
+    label: Lv.2
+  - id: programmers-49189
+    source: programmers
+    title: 가장 먼 노드
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/49189
+    difficulty: 2
+    label: Lv.3
+assignments:
+  jihoon-devstu:
+    picked: []
+    random: leetcode-872
+  myh7754:
+    picked: []
+    random: leetcode-55
+  perish95:
+    picked: []
+    random: programmers-49189
+  pinodo:
+    picked: []
+    random: programmers-42842
+  sjungwon03:
+    picked: []
+    random: leetcode-30
