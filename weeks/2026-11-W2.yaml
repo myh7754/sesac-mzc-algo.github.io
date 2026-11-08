@@ -1,0 +1,124 @@
+topic: dfs-bfs
+topic-name: DFS / BFS
+start: 2026-11-09
+end: 2026-11-15
+suggestions:
+  - id: leetcode-530
+    source: leetcode
+    title: 530. Minimum Absolute Difference in BST
+    url: https://leetcode.com/problems/minimum-absolute-difference-in-bst/
+    difficulty: 1
+    label: Easy
+  - id: programmers-43162
+    source: programmers
+    title: 네트워크
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/43162
+    difficulty: 2
+    label: Lv.3
+  - id: leetcode-802
+    source: leetcode
+    title: 802. Find Eventual Safe States
+    url: https://leetcode.com/problems/find-eventual-safe-states/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-127
+    source: leetcode
+    title: 127. Word Ladder
+    url: https://leetcode.com/problems/word-ladder/
+    difficulty: 3
+    label: Hard
+  - id: leetcode-101
+    source: leetcode
+    title: 101. Symmetric Tree
+    url: https://leetcode.com/problems/symmetric-tree/
+    difficulty: 1
+    label: Easy
+  - id: programmers-43165
+    source: programmers
+    title: 타겟 넘버
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/43165
+    difficulty: 2
+    label: Lv.2
+  - id: leetcode-337
+    source: leetcode
+    title: 337. House Robber III
+    url: https://leetcode.com/problems/house-robber-iii/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-864
+    source: leetcode
+    title: 864. Shortest Path to Get All Keys
+    url: https://leetcode.com/problems/shortest-path-to-get-all-keys/
+    difficulty: 3
+    label: Hard
+  - id: leetcode-100
+    source: leetcode
+    title: 100. Same Tree
+    url: https://leetcode.com/problems/same-tree/
+    difficulty: 1
+    label: Easy
+  - id: programmers-1844
+    source: programmers
+    title: 게임 맵 최단거리
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/1844
+    difficulty: 2
+    label: Lv.2
+  - id: leetcode-797
+    source: leetcode
+    title: 797. All Paths From Source to Target
+    url: https://leetcode.com/problems/all-paths-from-source-to-target/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-1192
+    source: leetcode
+    title: 1192. Critical Connections in a Network
+    url: https://leetcode.com/problems/critical-connections-in-a-network/
+    difficulty: 3
+    label: Hard
+problems:
+  - id: leetcode-149
+    source: leetcode
+    title: 149. Max Points on a Line
+    url: https://leetcode.com/problems/max-points-on-a-line/
+    difficulty: 3
+    label: Hard
+  - id: leetcode-188
+    source: leetcode
+    title: 188. Best Time to Buy and Sell Stock IV
+    url: https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv/
+    difficulty: 3
+    label: Hard
+  - id: leetcode-377
+    source: leetcode
+    title: 377. Combination Sum IV
+    url: https://leetcode.com/problems/combination-sum-iv/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-399
+    source: leetcode
+    title: 399. Evaluate Division
+    url: https://leetcode.com/problems/evaluate-division/
+    difficulty: 2
+    label: Medium
+  - id: programmers-12906
+    source: programmers
+    title: 같은 숫자는 싫어
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/12906
+    difficulty: 1
+    label: Lv.1
+assignments:
+  jihoon-devstu:
+    picked: []
+    random: programmers-12906
+  myh7754:
+    picked: []
+    random: leetcode-377
+  perish95:
+    picked: []
+    random: leetcode-399
+  pinodo:
+    picked: []
+    random: leetcode-149
+  sjungwon03:
+    picked: []
+    random: leetcode-188
