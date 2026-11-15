@@ -1,0 +1,124 @@
+topic: backtracking
+topic-name: 백트래킹
+start: 2026-11-16
+end: 2026-11-22
+suggestions:
+  - id: leetcode-257
+    source: leetcode
+    title: 257. Binary Tree Paths
+    url: https://leetcode.com/problems/binary-tree-paths/
+    difficulty: 1
+    label: Easy
+  - id: programmers-87694
+    source: programmers
+    title: 아이템 줍기
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/87694
+    difficulty: 2
+    label: Lv.2
+  - id: leetcode-22
+    source: leetcode
+    title: 22. Generate Parentheses
+    url: https://leetcode.com/problems/generate-parentheses/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-52
+    source: leetcode
+    title: 52. N-Queens II
+    url: https://leetcode.com/problems/n-queens-ii/
+    difficulty: 3
+    label: Hard
+  - id: leetcode-401
+    source: leetcode
+    title: 401. Binary Watch
+    url: https://leetcode.com/problems/binary-watch/
+    difficulty: 1
+    label: Easy
+  - id: programmers-12952
+    source: programmers
+    title: N-Queen
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/12952
+    difficulty: 2
+    label: Lv.2
+  - id: leetcode-77
+    source: leetcode
+    title: 77. Combinations
+    url: https://leetcode.com/problems/combinations/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-212
+    source: leetcode
+    title: 212. Word Search II
+    url: https://leetcode.com/problems/word-search-ii/
+    difficulty: 3
+    label: Hard
+  - id: leetcode-95
+    source: leetcode
+    title: 95. Unique Binary Search Trees II
+    url: https://leetcode.com/problems/unique-binary-search-trees-ii/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-679
+    source: leetcode
+    title: 679. 24 Game
+    url: https://leetcode.com/problems/24-game/
+    difficulty: 3
+    label: Hard
+  - id: leetcode-46
+    source: leetcode
+    title: 46. Permutations
+    url: https://leetcode.com/problems/permutations/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-301
+    source: leetcode
+    title: 301. Remove Invalid Parentheses
+    url: https://leetcode.com/problems/remove-invalid-parentheses/
+    difficulty: 3
+    label: Hard
+problems:
+  - id: leetcode-354
+    source: leetcode
+    title: 354. Russian Doll Envelopes
+    url: https://leetcode.com/problems/russian-doll-envelopes/
+    difficulty: 3
+    label: Hard
+  - id: leetcode-383
+    source: leetcode
+    title: 383. Ransom Note
+    url: https://leetcode.com/problems/ransom-note/
+    difficulty: 1
+    label: Easy
+  - id: leetcode-46
+    source: leetcode
+    title: 46. Permutations
+    url: https://leetcode.com/problems/permutations/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-547
+    source: leetcode
+    title: 547. Number of Provinces
+    url: https://leetcode.com/problems/number-of-provinces/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-700
+    source: leetcode
+    title: 700. Search in a Binary Search Tree
+    url: https://leetcode.com/problems/search-in-a-binary-search-tree/
+    difficulty: 1
+    label: Easy
+assignments:
+  jihoon-devstu:
+    picked: []
+    random: leetcode-700
+  myh7754:
+    picked: []
+    random: leetcode-354
+  perish95:
+    picked: []
+    random: leetcode-383
+  pinodo:
+    picked: []
+    random: leetcode-46
+  sjungwon03:
+    picked: []
+    random: leetcode-547
