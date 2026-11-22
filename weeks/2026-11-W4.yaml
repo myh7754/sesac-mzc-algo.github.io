@@ -1,0 +1,124 @@
+topic: dp
+topic-name: 동적 계획법
+start: 2026-11-23
+end: 2026-11-29
+suggestions:
+  - id: leetcode-70
+    source: leetcode
+    title: 70. Climbing Stairs
+    url: https://leetcode.com/problems/climbing-stairs/
+    difficulty: 1
+    label: Easy
+  - id: programmers-43105
+    source: programmers
+    title: 정수 삼각형
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/43105
+    difficulty: 2
+    label: Lv.3
+  - id: leetcode-918
+    source: leetcode
+    title: 918. Maximum Sum Circular Subarray
+    url: https://leetcode.com/problems/maximum-sum-circular-subarray/
+    difficulty: 2
+    label: Medium
+  - id: programmers-12907
+    source: programmers
+    title: 거스름돈
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/12907
+    difficulty: 3
+    label: Lv.4
+  - id: leetcode-42
+    source: leetcode
+    title: 42. Trapping Rain Water
+    url: https://leetcode.com/problems/trapping-rain-water/
+    difficulty: 3
+    label: Hard
+  - id: leetcode-338
+    source: leetcode
+    title: 338. Counting Bits
+    url: https://leetcode.com/problems/counting-bits/
+    difficulty: 1
+    label: Easy
+  - id: programmers-42895
+    source: programmers
+    title: N으로 표현
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/42895
+    difficulty: 2
+    label: Lv.3
+  - id: leetcode-22
+    source: leetcode
+    title: 22. Generate Parentheses
+    url: https://leetcode.com/problems/generate-parentheses/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-354
+    source: leetcode
+    title: 354. Russian Doll Envelopes
+    url: https://leetcode.com/problems/russian-doll-envelopes/
+    difficulty: 3
+    label: Hard
+  - id: leetcode-392
+    source: leetcode
+    title: 392. Is Subsequence
+    url: https://leetcode.com/problems/is-subsequence/
+    difficulty: 1
+    label: Easy
+  - id: programmers-12913
+    source: programmers
+    title: 땅따먹기
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/12913
+    difficulty: 2
+    label: Lv.2
+  - id: leetcode-931
+    source: leetcode
+    title: 931. Minimum Falling Path Sum
+    url: https://leetcode.com/problems/minimum-falling-path-sum/
+    difficulty: 2
+    label: Medium
+problems:
+  - id: leetcode-190
+    source: leetcode
+    title: 190. Reverse Bits
+    url: https://leetcode.com/problems/reverse-bits/
+    difficulty: 1
+    label: Easy
+  - id: leetcode-295
+    source: leetcode
+    title: 295. Find Median from Data Stream
+    url: https://leetcode.com/problems/find-median-from-data-stream/
+    difficulty: 3
+    label: Hard
+  - id: leetcode-704
+    source: leetcode
+    title: 704. Binary Search
+    url: https://leetcode.com/problems/binary-search/
+    difficulty: 1
+    label: Easy
+  - id: leetcode-990
+    source: leetcode
+    title: 990. Satisfiability of Equality Equations
+    url: https://leetcode.com/problems/satisfiability-of-equality-equations/
+    difficulty: 2
+    label: Medium
+  - id: programmers-12909
+    source: programmers
+    title: 올바른 괄호
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/12909
+    difficulty: 2
+    label: Lv.2
+assignments:
+  jihoon-devstu:
+    picked: []
+    random: leetcode-190
+  myh7754:
+    picked: []
+    random: programmers-12909
+  perish95:
+    picked: []
+    random: leetcode-704
+  pinodo:
+    picked: []
+    random: leetcode-990
+  sjungwon03:
+    picked: []
+    random: leetcode-295
