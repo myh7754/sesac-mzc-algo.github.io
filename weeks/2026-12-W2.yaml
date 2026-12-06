@@ -1,0 +1,124 @@
+topic: tree
+topic-name: 트리
+start: 2026-12-07
+end: 2026-12-13
+suggestions:
+  - id: leetcode-530
+    source: leetcode
+    title: 530. Minimum Absolute Difference in BST
+    url: https://leetcode.com/problems/minimum-absolute-difference-in-bst/
+    difficulty: 1
+    label: Easy
+  - id: programmers-42892
+    source: programmers
+    title: 길 찾기 게임
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/42892
+    difficulty: 2
+    label: Lv.3
+  - id: leetcode-103
+    source: leetcode
+    title: 103. Binary Tree Zigzag Level Order Traversal
+    url: https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-124
+    source: leetcode
+    title: 124. Binary Tree Maximum Path Sum
+    url: https://leetcode.com/problems/binary-tree-maximum-path-sum/
+    difficulty: 3
+    label: Hard
+  - id: leetcode-100
+    source: leetcode
+    title: 100. Same Tree
+    url: https://leetcode.com/problems/same-tree/
+    difficulty: 1
+    label: Easy
+  - id: leetcode-337
+    source: leetcode
+    title: 337. House Robber III
+    url: https://leetcode.com/problems/house-robber-iii/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-834
+    source: leetcode
+    title: 834. Sum of Distances in Tree
+    url: https://leetcode.com/problems/sum-of-distances-in-tree/
+    difficulty: 3
+    label: Hard
+  - id: leetcode-872
+    source: leetcode
+    title: 872. Leaf-Similar Trees
+    url: https://leetcode.com/problems/leaf-similar-trees/
+    difficulty: 1
+    label: Easy
+  - id: leetcode-105
+    source: leetcode
+    title: 105. Construct Binary Tree from Preorder and Inorder Traversal
+    url: https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-968
+    source: leetcode
+    title: 968. Binary Tree Cameras
+    url: https://leetcode.com/problems/binary-tree-cameras/
+    difficulty: 3
+    label: Hard
+  - id: leetcode-226
+    source: leetcode
+    title: 226. Invert Binary Tree
+    url: https://leetcode.com/problems/invert-binary-tree/
+    difficulty: 1
+    label: Easy
+  - id: leetcode-427
+    source: leetcode
+    title: 427. Construct Quad Tree
+    url: https://leetcode.com/problems/construct-quad-tree/
+    difficulty: 2
+    label: Medium
+problems:
+  - id: leetcode-1
+    source: leetcode
+    title: 1. Two Sum
+    url: https://leetcode.com/problems/two-sum/
+    difficulty: 1
+    label: Easy
+  - id: leetcode-122
+    source: leetcode
+    title: 122. Best Time to Buy and Sell Stock II
+    url: https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-139
+    source: leetcode
+    title: 139. Word Break
+    url: https://leetcode.com/problems/word-break/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-48
+    source: leetcode
+    title: 48. Rotate Image
+    url: https://leetcode.com/problems/rotate-image/
+    difficulty: 2
+    label: Medium
+  - id: programmers-42584
+    source: programmers
+    title: 주식가격
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/42584
+    difficulty: 2
+    label: Lv.2
+assignments:
+  jihoon-devstu:
+    picked: []
+    random: leetcode-1
+  myh7754:
+    picked: []
+    random: leetcode-139
+  perish95:
+    picked: []
+    random: leetcode-48
+  pinodo:
+    picked: []
+    random: leetcode-122
+  sjungwon03:
+    picked: []
+    random: programmers-42584
