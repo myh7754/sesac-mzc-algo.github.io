@@ -1,0 +1,124 @@
+topic: graph
+topic-name: 그래프
+start: 2026-12-14
+end: 2026-12-20
+suggestions:
+  - id: leetcode-997
+    source: leetcode
+    title: 997. Find the Town Judge
+    url: https://leetcode.com/problems/find-the-town-judge/
+    difficulty: 1
+    label: Easy
+  - id: programmers-49189
+    source: programmers
+    title: 가장 먼 노드
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/49189
+    difficulty: 2
+    label: Lv.3
+  - id: leetcode-399
+    source: leetcode
+    title: 399. Evaluate Division
+    url: https://leetcode.com/problems/evaluate-division/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-839
+    source: leetcode
+    title: 839. Similar String Groups
+    url: https://leetcode.com/problems/similar-string-groups/
+    difficulty: 3
+    label: Hard
+  - id: programmers-49191
+    source: programmers
+    title: 순위
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/49191
+    difficulty: 2
+    label: Lv.3
+  - id: leetcode-785
+    source: leetcode
+    title: 785. Is Graph Bipartite?
+    url: https://leetcode.com/problems/is-graph-bipartite/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-1192
+    source: leetcode
+    title: 1192. Critical Connections in a Network
+    url: https://leetcode.com/problems/critical-connections-in-a-network/
+    difficulty: 3
+    label: Hard
+  - id: leetcode-1061
+    source: leetcode
+    title: 1061. Lexicographically Smallest Equivalent String
+    url: https://leetcode.com/problems/lexicographically-smallest-equivalent-string/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-803
+    source: leetcode
+    title: 803. Bricks Falling When Hit
+    url: https://leetcode.com/problems/bricks-falling-when-hit/
+    difficulty: 3
+    label: Hard
+  - id: leetcode-133
+    source: leetcode
+    title: 133. Clone Graph
+    url: https://leetcode.com/problems/clone-graph/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-778
+    source: leetcode
+    title: 778. Swim in Rising Water
+    url: https://leetcode.com/problems/swim-in-rising-water/
+    difficulty: 3
+    label: Hard
+  - id: leetcode-797
+    source: leetcode
+    title: 797. All Paths From Source to Target
+    url: https://leetcode.com/problems/all-paths-from-source-to-target/
+    difficulty: 2
+    label: Medium
+problems:
+  - id: leetcode-289
+    source: leetcode
+    title: 289. Game of Life
+    url: https://leetcode.com/problems/game-of-life/
+    difficulty: 2
+    label: Medium
+  - id: leetcode-69
+    source: leetcode
+    title: 69. Sqrt(x)
+    url: https://leetcode.com/problems/sqrtx/
+    difficulty: 1
+    label: Easy
+  - id: leetcode-744
+    source: leetcode
+    title: 744. Find Smallest Letter Greater Than Target
+    url: https://leetcode.com/problems/find-smallest-letter-greater-than-target/
+    difficulty: 1
+    label: Easy
+  - id: leetcode-990
+    source: leetcode
+    title: 990. Satisfiability of Equality Equations
+    url: https://leetcode.com/problems/satisfiability-of-equality-equations/
+    difficulty: 2
+    label: Medium
+  - id: programmers-60058
+    source: programmers
+    title: 괄호 변환
+    url: https://school.programmers.co.kr/learn/courses/30/lessons/60058
+    difficulty: 2
+    label: Lv.2
+assignments:
+  jihoon-devstu:
+    picked: []
+    random: leetcode-69
+  myh7754:
+    picked: []
+    random: leetcode-744
+  perish95:
+    picked: []
+    random: leetcode-990
+  pinodo:
+    picked: []
+    random: leetcode-289
+  sjungwon03:
+    picked: []
+    random: programmers-60058
